@@ -1,15 +1,18 @@
 Open File Manager. There are two. Use this one.
 
-[[https://github.com/charlierobson/processing/imgs/Screenshot_20160920-194748.png|alt=File Manager]]
+[[https://github.com/charlierobson/processing/blob/master/imgs/Screenshot_20160920-194748.png|alt=File Manager]]
 
 The home screen will show categories of files. You want Video, this time.
 
+[[https://github.com/charlierobson/processing/blob/master/imgs/Screenshot_20160920-194757.png|alt=File Manager]]
 
 Long press on the files you want to copy. In this case they're all grouped together so they're all selected at once. If you want a bunch of random files long press the first which will put you into select mode. Then simply tap the rest. Ticks will appear on selected files.
 
-Press on the menu icon in the top right. It's the vertical ellipsis.
+[[https://github.com/charlierobson/processing/blob/master/imgs/Screenshot_20160920-194805.png|alt=File Manager]]
 
-Select copy or move. I'd move things from your phone unless you really need them on there, as your storage is limited.
+Press on the menu icon in the top right. It's the vertical ellipsis. Select copy or move. I'd move things from your phone unless you really need them on there, as your storage is limited.
+
+[[https://github.com/charlierobson/processing/blob/master/imgs/Screenshot_20160920-194814.png|alt=File Manager]]
 
 Choose your destination. In this case it's a network place.
 
