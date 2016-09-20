@@ -16,10 +16,14 @@ Press on the menu icon in the top right. It's the vertical ellipsis. Select copy
 
 Choose your destination. In this case it's a network place.
 
+[[https://github.com/charlierobson/processing/blob/master/imgs/Screenshot_20160920-194822.png|alt=File Manager]]
+
 You know the one.
 
-From there you navigate to the target folder.
+[[https://github.com/charlierobson/processing/blob/master/imgs/Screenshot_20160920-194827.png|alt=File Manager]]
 
-Select OK and the files will make their merry way.
+From there you navigate to the target folder. Select OK and the files will make their merry way.
+
+[[https://github.com/charlierobson/processing/blob/master/imgs/Screenshot_20160920-194849.png|alt=File Manager]]
 
 Just do the reverse if you want to copy i.e. music from NAS2/Music to your phone's Music folder.
