@@ -2,7 +2,7 @@ Open File Manager. There are two. Use this one.
 
 [[https://github.com/charlierobson/processing/blob/master/imgs/Screenshot_20160920-194748.png|alt=File Manager]]
 
-The home screen will show categories of files. You want Video, this time.
+The home screen will show categories of files. In this case you want _Videos_.
 
 [[https://github.com/charlierobson/processing/blob/master/imgs/Screenshot_20160920-194757.png|alt=File Manager]]
 
